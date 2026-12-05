@@ -1,0 +1,14 @@
+[project]
+name = "claudeml"
+requires-python = ">=3.14,<3.15"
+version = "0.1.0"
+description = "benchmarks for machine learning research coding tasks"
+
+# deployment dependencies
+dependencies = [
+]
+
+# developer dependencies
+[dependency-groups]
+dev = [
+]
